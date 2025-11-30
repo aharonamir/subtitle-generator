@@ -1,0 +1,13 @@
+[project]
+name = "subtitle-generator"
+version = "0.1.0"
+requires-python = ">=3.10"
+
+dependencies = [
+    "openai-whisper",
+    "srt",
+    "torch>=2.8.0",
+    "tqdm",
+]
+
+[tool.uv]

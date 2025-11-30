@@ -1,0 +1,92 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+eggs/
+*.egg-info/
+pip-wheel-metadata/
+share/python-wheels/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+
+# Pyenv
+.python-version
+
+# virtualenv
+.venv/
+venv/
+ENV/
+env/
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sphinx
+_docs/
+
+# mypy
+.mypy_cache/
+
+# Logs
+*.log
+
+# Local env files
+.env
+.env.*
+
+# Build artifacts
+*.egg
+*.whl
+
+# Temporary files
+*.swp
+*~
+
+# ffmpeg output (if you want to avoid committing generated subbed files)
+# Uncomment if you don't want generated _subbed files tracked
+# *_subbed.*
+
+# Model/data caches (large files)
+__pytorch_cache__/
+*.pt
+*.pth
+
+# Office temp files
+~$*
+
+# Other
+*.sqlite3
+
+# End of .gitignore
