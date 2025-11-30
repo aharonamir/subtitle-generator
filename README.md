@@ -82,21 +82,6 @@ python merge_subtitles.py C:\path\to\folder --to-docx merged.docx
 
 This merges all `.docx` files found recursively into one document. Each file gets a filename header and a page break between documents.
 
-## Git / GitHub
-
-To initialize a git repository and push to GitHub:
-
-```powershell
-cd C:\Users\amira\workspace\subtitle-generator
-git init
-git add .
-git commit -m "Initial import: subtitle-generator"
-# create a GitHub repo (via the website or CLI) then add remote and push:
-git remote add origin https://github.com/<your-username>/<repo-name>.git
-git branch -M main
-git push -u origin main
-```
-
 ## Notes and troubleshooting
 
 - If `torch.cuda.is_available()` returns `False` even though you have an NVIDIA GPU, ensure:
